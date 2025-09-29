@@ -1,0 +1,193 @@
+{% extends 'keepsimple/base.html' %}
+{% load static %}
+
+{% block sidebar %}{% endblock %}  <!-- Отключаем сайдбар -->
+
+{% block main %}
+
+<div id="main" class="twelve columns" style="max-width:none; width:100%; padding:0 20px;"> <!-- Full width -->
+
+    <!-- Section Head -->
+    <div class="row section-head">
+        <div class="twelve columns">
+            <h1>Style Guide.</h1>
+            <p class="lead add-bottom">
+                At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditipraesentium voluptatum
+                deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate.
+                At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium.
+            </p>
+        </div>
+    </div>
+
+    <!-- Paragraph and Drop Caps -->
+    <div class="row add-bottom">
+        <hr>
+        <div class="six columns add-bottom">
+            <h3>Paragraph and Image</h3>
+            <p>
+                <a href="#"><img width="120" height="120" class="pull-left" alt="sample-image"
+                    src="{% static 'keepsimple/images/sample-image.jpg' %}"></a>
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec libero. Suspendisse bibendum...
+            </p>
+            <p>
+                A <a href="#">link</a>, <abbr title="this really isn't a very good description">abbreviation</abbr>,
+                <strong>strong text</strong>, <em>em text</em>, <del>deleted text</del>, and
+                <mark>this is a mark text</mark>.
+            </p>
+        </div>
+
+        <div class="six columns add-bottom">
+            <h3>Drop Caps</h3>
+            <p class="drop-cap">
+                Far far away, behind the word mountains, far from the countries Vokalia and Consonantia...
+            </p>
+            <h3>Small Print</h3>
+            <p>
+                Buy one widget, get one free!
+                <small>(While supplies last. Offer expires on the vernal equinox. Not valid in Ohio.)</small>
+            </p>
+        </div>
+        <hr />
+    </div>
+
+    <!-- Pull and Block Quotes -->
+    <div class="row add-bottom">
+        <div class="six columns add-bottom">
+            <h3>Pull Quotes</h3>
+            <aside class="pull-quote">
+                <blockquote>
+                    <p>It is a paradisematic country, in which roasted parts of sentences fly into your mouth...</p>
+                </blockquote>
+            </aside>
+        </div>
+
+        <div class="six columns add-bottom">
+            <h3>Block Quotes</h3>
+            <blockquote cite="http://where-i-got-my-info-from.com">
+                <p>Your work is going to fill a large part of your life, and the only way to be truly satisfied is to do what you believe is great work...</p>
+                <cite><a href="#">Steve Jobs</a></cite>
+            </blockquote>
+            <blockquote>
+                <p>Good design is as little design as possible.</p>
+                <cite>Dieter Rams</cite>
+            </blockquote>
+        </div>
+        <hr />
+    </div>
+
+    <!-- Definition Lists -->
+    <div class="row add-bottom">
+        <div class="eight columns add-bottom">
+            <h3 class="add-bottom">Definition Lists</h3>
+            <h5>a) Multi-line Definitions</h5>
+            <dl>
+                <dt><strong>This is a term</strong></dt>
+                <dd>This is the definition...</dd>
+                <dt><strong>Another Term</strong></dt>
+                <dd>And it gets a definition too...</dd>
+            </dl>
+
+            <h5>b) Inline Definitions</h5>
+            <dl class="lining">
+                <dt><strong>This is a term</strong></dt>
+                <dd>This is the definition...</dd>
+            </dl>
+
+            <h5>c) Dictionary-style Definition</h5>
+            <dl class="dictionary-style">
+                <dt><strong>This is a term</strong></dt>
+                <dd>This is the definition...</dd>
+            </dl>
+        </div>
+
+        <div class="four columns add-bottom">
+            <h3>Example Lists</h3>
+            <ol>
+                <li>Here is an example</li>
+                <li>of an ordered list</li>
+            </ol>
+            <ul class="disc">
+                <li>Here is an example</li>
+                <li>of an unordered list</li>
+            </ul>
+
+            <h3>Stats Tabs</h3>
+            <ul class="stats-tabs">
+                <li><a href="#">1,234 <em>Sasuke</em></a></li>
+                <li><a href="#">567 <em>Hinata</em></a></li>
+                <li><a href="#">23,456 <em>Naruto</em></a></li>
+                <li><a href="#">3,456 <em>Kiba</em></a></li>
+                <li><a href="#">456 <em>Shikamaru</em></a></li>
+                <li><a href="#">26 <em>Sakura</em></a></li>
+            </ul>
+
+            <h3>Headers</h3>
+            <h1>H1 Heading</h1>
+            <h2>H2 Heading</h2>
+            <h3>H3 Heading</h3>
+            <h4>H4 Heading</h4>
+            <h5>H5 Heading</h5>
+            <h6>H6 Heading</h6>
+
+            <hr>
+            <h3>button</h3>
+            <a class="button" href="#">button</a>
+        </div>
+        <hr />
+    </div>
+
+    <!-- Pagination -->
+    <div class="row add-bottom">
+        <div class="twelve columns add-bottom">
+            <h3 class="add-bottom">Pagination</h3>
+            <nav class="pagination add-bottom">
+                <span class="page-numbers prev inactive">Prev</span>
+                <span class="page-numbers current">1</span>
+                <a href="#" class="page-numbers">2</a>
+                <a href="#" class="page-numbers">3</a>
+                <a href="#" class="page-numbers">4</a>
+                <a href="#" class="page-numbers">5</a>
+                <a href="#" class="page-numbers next">Next</a>
+            </nav>
+        </div>
+        <hr />
+    </div>
+
+    <!-- Columns -->
+    <div class="row">
+        <div class="twelve columns">
+            <h3 class="half-bottom">Columns</h3>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="four columns"><p>Content 1</p></div>
+        <div class="four columns"><p>Content 2</p></div>
+        <div class="four columns"><p>Content 3</p></div>
+    </div>
+
+    <div class="row">
+        <div class="three columns"><p>Content 1</p></div>
+        <div class="three columns"><p>Content 2</p></div>
+        <div class="three columns"><p>Content 3</p></div>
+        <div class="three columns"><p>Content 4</p></div>
+    </div>
+
+    <div class="row">
+        <div class="six columns"><p>Content 1</p></div>
+        <div class="six columns"><p>Content 2</p></div>
+    </div>
+
+    <div class="row">
+        <div class="eight columns"><p>Content 1</p></div>
+        <div class="four columns"><p>Content 2</p></div>
+    </div>
+
+    <div class="row">
+        <div class="three columns"><p>Content 1</p></div>
+        <div class="nine columns"><p>Content 2</p></div>
+    </div>
+
+</div> <!-- end main -->
+
+{% endblock %}
